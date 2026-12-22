@@ -1,5 +1,5 @@
 /**
- * Construction du site OcciBoost.
+ * Construction du site Tremple.
  *
  *   npm run build           → dist/ : site de production pré-rendu (HTML statique + hydratation React)
  *   npm run build:preview   → dist-preview/ : version autonome (un fichier HTML par page, tout intégré)
@@ -101,7 +101,7 @@ if (!preview) {
     let html;
     if (p.id === 'home') {
       // page principale de l'artifact : le squelette <html>/<head>/<body> est ajouté à la publication
-      html = `<title>OcciBoost</title>\n<meta name="description" content="${meta.description}">\n<style>${safeCss}</style>\n${app}\n<script type="module">${js}</script>\n`;
+      html = `<title>Tremple</title>\n<meta name="description" content="${meta.description}">\n<style>${safeCss}</style>\n${app}\n<script type="module">${js}</script>\n`;
     } else {
       html = `<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>${meta.title}</title>\n<style>${safeCss}</style>\n</head>\n<body>\n${app}\n<script type="module">${js}</script>\n</body>\n</html>\n`;
     }

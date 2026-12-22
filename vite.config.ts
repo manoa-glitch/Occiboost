@@ -10,7 +10,7 @@ import tailwindcss from '@tailwindcss/vite';
  */
 function mockupUnits(): Plugin {
   return {
-    name: 'occiboost:mockup-units',
+    name: 'tremple:mockup-units',
     enforce: 'pre',
     transform(code, id) {
       const file = id.split('?')[0].replace(/\\/g, '/');

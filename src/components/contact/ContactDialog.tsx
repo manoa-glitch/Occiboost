@@ -79,7 +79,7 @@ export function ContactDialog() {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({
-              _subject: `Nouvelle demande OcciBoost — ${get('nom') || 'Prospect'}${get('entreprise') ? ` (${get('entreprise')})` : ''}`,
+              _subject: `Nouvelle demande Tremple — ${get('nom') || 'Prospect'}${get('entreprise') ? ` (${get('entreprise')})` : ''}`,
               _template: 'table',
               _captcha: 'false',
               _replyto: get('email'),

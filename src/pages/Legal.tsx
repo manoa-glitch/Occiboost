@@ -22,7 +22,7 @@ function Mentions() {
     <>
       <Block title="Éditeur du site">
         <p>
-          Le site OcciBoost est édité par <Field value={l.publisher} label="Nom ou raison sociale" />,{' '}
+          Le site Tremple est édité par <Field value={l.publisher} label="Nom ou raison sociale" />,{' '}
           <Field value={l.status} label="Statut juridique" />.
         </p>
         <ul>
@@ -51,12 +51,12 @@ function Mentions() {
       </Block>
       <Block title="Propriété intellectuelle">
         <p>
-          L’ensemble des contenus de ce site (textes, visuels, logo, mise en page) est la propriété d’OcciBoost, sauf mention
+          L’ensemble des contenus de ce site (textes, visuels, logo, mise en page) est la propriété d’Tremple, sauf mention
           contraire. Toute reproduction ou réutilisation sans autorisation écrite préalable est interdite.
         </p>
         <p>
           Les sites présentés à titre d’exemple (Sauge &amp; Sel, Atelier Fil du Bois, Kelvia, Rivage Immobilier) sont des
-          concepts créés par OcciBoost pour des entreprises fictives. Assmati est une réalisation réelle.
+          concepts créés par Tremple pour des entreprises fictives. Assmati est une réalisation réelle.
         </p>
       </Block>
       <Block title="Données personnelles et cookies">
@@ -68,7 +68,7 @@ function Mentions() {
       </Block>
       <Block title="Crédits">
         <p>
-          Conception et réalisation : OcciBoost. Typographies Mona Sans, Young Serif, IBM Plex Sans et Cormorant Garamond,
+          Conception et réalisation : Tremple. Typographies Mona Sans, Young Serif, IBM Plex Sans et Cormorant Garamond,
           distribuées sous licence SIL Open Font License.
         </p>
       </Block>
@@ -82,7 +82,7 @@ function Privacy() {
     <>
       <Block title="Responsable du traitement">
         <p>
-          <Field value={l.publisher} label="Nom ou raison sociale" />, éditeur du site OcciBoost, est responsable du
+          <Field value={l.publisher} label="Nom ou raison sociale" />, éditeur du site Tremple, est responsable du
           traitement des données collectées sur ce site.
         </p>
       </Block>
@@ -102,7 +102,7 @@ function Privacy() {
       </Block>
       <Block title="Destinataires">
         <p>
-          Vos données sont destinées exclusivement à OcciBoost. Elles ne sont ni vendues ni cédées. Elles sont hébergées par
+          Vos données sont destinées exclusivement à Tremple. Elles ne sont ni vendues ni cédées. Elles sont hébergées par
           notre prestataire technique (<Field value={l.host} label="Hébergeur" />
           ), et transmises par email via le service FormSubmit (formsubmit.co), qui agissent en tant que sous-traitants. Si
           un prestataire est situé hors de l’Union européenne, les transferts sont

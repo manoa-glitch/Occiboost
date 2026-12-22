@@ -34,7 +34,7 @@
   font-size: 0.92rem;
 }
 
-/* Bouton principal : la « lumière » OcciBoost. Un reflet traverse le bouton au survol. */
+/* Bouton principal : la « lumière » Tremple. Un reflet traverse le bouton au survol. */
 .btn-primary {
   color: var(--color-night-900);
   background: var(--boost);

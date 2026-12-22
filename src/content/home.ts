@@ -139,7 +139,7 @@ export const sectors = {
 };
 
 export const benefits = {
-  title: 'Pourquoi OcciBoost ?',
+  title: 'Pourquoi Tremple ?',
   lead: 'Un beau site ne suffit pas. Le vôtre doit aussi rassurer, guider et convaincre.',
   items: [
     { id: 'image', title: 'Image professionnelle', text: 'Votre site est à la hauteur de votre entreprise, dès la première seconde.' },

@@ -12,7 +12,7 @@ const listings = [
   { img: loft, price: '612 000 €', type: 'Loft', rooms: '4 pièces', area: '145 m²', place: 'Le Port', tag: '' },
 ];
 
-/** Concept « Rivage Immobilier » — agence immobilière (section « Pourquoi OcciBoost ? »). */
+/** Concept « Rivage Immobilier » — agence immobilière (section « Pourquoi Tremple ? »). */
 export function RealEstateSite({ variant = 'desktop' }: MockProps) {
   const shown = variant === 'mobile' ? listings.slice(0, 2) : variant === 'tablet' ? listings.slice(0, 2) : listings;
   return (

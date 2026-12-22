@@ -1,24 +1,24 @@
 /**
- * Configuration centrale du site OcciBoost.
+ * Configuration centrale du site Tremple.
  *
  * Toutes les coordonnées et informations légales se modifient ICI.
  * Les champs vides ('') sont des emplacements à compléter : le site les affiche
  * comme « à renseigner » (coordonnées) ou les masque (réseaux sociaux).
  */
 export const site = {
-  name: 'OcciBoost',
+  name: 'Tremple',
   baseline: 'Création de sites internet à Toulouse et en Occitanie',
 
   /** Implantation : sert au texte du site et au référencement local. */
   location: { city: 'Toulouse', region: 'Occitanie', label: 'Toulouse · Occitanie' },
 
   /** Adresse publique du site, sans « / » final. Sert au canonical, à Open Graph et au sitemap. */
-  url: 'https://occiboost.netlify.app', // à remplacer par votre domaine définitif
+  url: 'https://tremple.fr',
 
   contact: {
     phone: '07 84 01 63 12',
     phoneHref: '+33784016312',
-    email: 'occiboost@outlook.com',
+    email: 'tremplecontact@gmail.com',
   },
 
   /** Réseaux sociaux : ajoutez les liens réels, ils apparaîtront automatiquement dans le pied de page. */
@@ -37,7 +37,7 @@ export const site = {
      * La toute première demande déclenche un email « Activate » à cette adresse : cliquez dessus une fois.
      * Mettez '' pour désactiver.
      */
-    emailRelay: 'https://formsubmit.co/ajax/occiboost@outlook.com',
+    emailRelay: 'https://formsubmit.co/ajax/tremplecontact@gmail.com',
   },
 
   /** Informations des mentions légales — à compléter avant la mise en ligne. */

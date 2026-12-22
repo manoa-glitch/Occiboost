@@ -10,23 +10,23 @@ export type PageMeta = { title: string; description: string; path: string; robot
 
 export const pages: Record<PageId, PageMeta> = {
   home: {
-    title: 'OcciBoost — Création de sites internet à Toulouse et en Occitanie',
+    title: 'Tremple — Création de sites internet à Toulouse et en Occitanie',
     description:
       'Création de sites internet sur mesure à Toulouse et en Occitanie : site vitrine, e-commerce, refonte. Un interlocuteur local qui vient vous rencontrer. Parlez-nous de votre projet.',
     path: paths.home,
   },
   mentions: {
-    title: 'Mentions légales — OcciBoost',
-    description: 'Mentions légales du site OcciBoost, création de sites internet professionnels.',
+    title: 'Mentions légales — Tremple',
+    description: 'Mentions légales du site Tremple, création de sites internet professionnels.',
     path: paths.mentions,
   },
   confidentialite: {
-    title: 'Politique de confidentialité — OcciBoost',
-    description: 'Comment OcciBoost collecte, utilise et protège vos données personnelles.',
+    title: 'Politique de confidentialité — Tremple',
+    description: 'Comment Tremple collecte, utilise et protège vos données personnelles.',
     path: paths.confidentialite,
   },
   notfound: {
-    title: 'Page introuvable — OcciBoost',
+    title: 'Page introuvable — Tremple',
     description: 'Cette page n’existe pas ou a été déplacée.',
     path: '/404.html',
     robots: 'noindex',

@@ -35,7 +35,7 @@ export function Hero() {
             <span className="pill-dot">
               <LogoMark id="logo-pill" className="pill-mark" />
             </span>
-            <span className="pill-brand">OcciBoost</span>
+            <span className="pill-brand">Tremple</span>
             <span className="pill-sep" aria-hidden="true" />
             <span>
               {hero.badge}

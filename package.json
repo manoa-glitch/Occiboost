@@ -1,9 +1,9 @@
 {
-  "name": "occiboost-site",
+  "name": "tremple-site",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Site internet d'OcciBoost — création de sites internet professionnels",
+  "description": "Site internet de Tremple — création de sites internet professionnels",
   "scripts": {
     "dev": "vite",
     "build": "node scripts/build.mjs",

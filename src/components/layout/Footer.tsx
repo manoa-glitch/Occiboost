@@ -78,7 +78,7 @@ export function Footer({ page }: { page: PageId }) {
         </div>
 
         <div className="footer-bottom">
-          <p>© {year} OcciBoost. Tous droits réservés.</p>
+          <p>© {year} Tremple. Tous droits réservés.</p>
           <ul>
             <li>
               <a href={paths.mentions}>Mentions légales</a>
@@ -90,7 +90,7 @@ export function Footer({ page }: { page: PageId }) {
         </div>
       </div>
       <div className="footer-word" aria-hidden="true">
-        OcciBoost
+        Tremple
       </div>
     </footer>
   );

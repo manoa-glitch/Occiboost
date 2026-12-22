@@ -1,5 +1,5 @@
 /**
- * Logo OcciBoost : un « O » ouvert dont s'échappe un point de lumière — l'élan, le « boost ».
+ * Logo Tremple (tracé hérité de l'ancienne identité, à remplacer par le logo actuel).
  */
 export function LogoMark({ id, className = 'logo-mark' }: { id: string; className?: string }) {
   return (
@@ -23,11 +23,11 @@ export function LogoMark({ id, className = 'logo-mark' }: { id: string; classNam
   );
 }
 
-export function Logo({ id, href, label = 'OcciBoost, retour à l’accueil' }: { id: string; href: string; label?: string }) {
+export function Logo({ id, href, label = 'Tremple, retour à l’accueil' }: { id: string; href: string; label?: string }) {
   return (
     <a className="logo" href={href} aria-label={label}>
       <LogoMark id={id} />
-      <span>OcciBoost</span>
+      <span>Tremple</span>
     </a>
   );
 }
